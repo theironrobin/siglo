@@ -286,7 +286,7 @@ class Caffeinator():
 
             self.gnome_power = self.safe_lookup(
                 "org.gnome.settings-daemon.plugins.power",
-                "GNOME power settings not found, you're on your own for system sleep"
+                "GNOME power settings not found. System sleep will not be inhibited."
             )
             if self.gnome_power:
                 self.sleep_inactive_battery_timeout = self.gnome_power.get_int("sleep-inactive-battery-timeout")
